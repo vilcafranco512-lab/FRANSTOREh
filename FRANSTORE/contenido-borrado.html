@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido Borrado — PixelSecret</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page">
+
+  <div class="topbar">
+    <div class="topbar__dots">
+      <span class="topbar__dot topbar__dot--green"></span>
+      <span class="topbar__dot topbar__dot--red"></span>
+      <span class="topbar__dot topbar__dot--yellow"></span>
+    </div>
+    <span class="topbar__title">PixelSecret — Curiosidades y Secretos</span>
+  </div>
+
+  <header class="header">
+    <div class="header__logo">
+      <span class="header__logo-icon">🎮</span>
+      <span class="header__logo-text">PixelSecret</span>
+    </div>
+
+    <nav class="header__nav">
+      <ul class="header__list">
+        <li class="header__item">
+          <a href="index.html" class="header__link">INICIO</a>
+        </li>
+
+        <li class="header__item header__item--dropdown">
+          <button type="button" class="header__link header__link--active" id="dropdownToggle" aria-expanded="false">
+            CURIOSIDADES <span class="header__arrow">▾</span>
+          </button>
+
+          <ul class="dropdown" id="dropdownMenu">
+            <li class="dropdown__item">
+              <a href="easter-eggs.html" class="dropdown__link">🥚 Easter Eggs</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="bugs-famosos.html" class="dropdown__link">👾 Bugs Famosos</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="contenido-borrado.html" class="dropdown__link">✂️ Contenido Borrado</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="lore-oculto.html" class="dropdown__link">📜 Lore Oculto</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="records-miticos.html" class="dropdown__link">🏆 Récords Míticos</a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page__content">
+
+    <section class="category-hero">
+      <span class="category-hero__breadcrumb">INICIO / CURIOSIDADES / CONTENIDO BORRADO</span>
+      <h1 class="category-hero__title">✂️ Contenido Borrado</h1>
+      <p class="category-hero__description">
+        Niveles descartados, personajes eliminados y archivos ocultos que quedaron dentro del código.
+      </p>
+    </section>
+
+    <section class="featured">
+      <div class="featured__toolbar">
+        <h2 class="featured__heading">&gt; ARCHIVOS ENCONTRADOS</h2>
+
+        <div class="filters">
+          <button type="button" class="filters__btn filters__btn--active" data-filter="all">TODOS</button>
+          <button type="button" class="filters__btn" data-filter="90s">RETRO 90s</button>
+          <button type="button" class="filters__btn" data-filter="2000s">2000s</button>
+          <button type="button" class="filters__btn" data-filter="moderno">MODERNO</button>
+        </div>
+      </div>
+
+      <div class="featured__grid">
+        <article class="card" data-era="90s">
+          <img src="img/crash1.webp" alt="Crash Bandicoot" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">✂️ CONTENIDO BORRADO • CRASH BANDICOOT</span>
+            <h3 class="card__title">Su primer nombre fue "Willy the Wombat"</h3>
+            <p class="card__text">
+              Durante su desarrollo en Naughty Dog en 1996, el personaje tenía otro nombre y aspecto antes del lanzamiento final.
+            </p>
+            <button type="button" class="card__btn"
+              data-title="Su primer nombre fue 'Willy the Wombat'"
+              data-meta="1996 • PlayStation 1 • RETRO 90s"
+              data-img="img/crash1.webp"
+              data-detail="Antes de ser bautizado como Crash Bandicoot, el proyecto se llamaba 'Sonic's Ass Game' y su protagonista era 'Willy the Wombat'. Universal Interactive exigió cambiar el nombre para evitar conflictos legales con una serie animada de la época.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-era="90s">
+          <img src="img/mario64.jpg" alt="Super Mario 64" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">✂️ CONTENIDO BORRADO • SUPER MARIO 64</span>
+            <h3 class="card__title">El misterio real de "L is Real 2401"</h3>
+            <p class="card__text">
+              Durante 24 años se creyó que Luigi estaba oculto en el juego, hasta que una filtración confirmó que sí fue modelado y borrado.
+            </p>
+            <button type="button" class="card__btn"
+              data-title="El misterio real de 'L is Real 2401'"
+              data-meta="1996 • Nintendo 64 • RETRO 90s"
+              data-img="img/mario64.jpg"
+              data-detail="En el patio del castillo hay una estatua con una placa borrosa que los fans leían como 'L is Real 2401'. En julio de 2020, exactamente 24 años y 1 mes después del estreno, se filtró el código fuente de Nintendo y aparecieron los archivos originales del modelo 3D de Luigi descartado.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-era="2000s">
+          <img src="img/halflife2.jpg" alt="Half-Life 2 Beta" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">✂️ CONTENIDO BORRADO • HALF-LIFE 2</span>
+            <h3 class="card__title">La versión oscura eliminada de Ciudad 17</h3>
+            <p class="card__text">
+              La versión original de 2003 tenía una atmósfera mucho más sombría, enemigos cortados y niveles completos descartados.
+            </p>
+            <button type="button" class="card__btn"
+              data-title="La versión oscura eliminada de Ciudad 17"
+              data-meta="2004 • PC • 2000s"
+              data-img="img/halflife2.jpg"
+              data-detail="Originalmente Half-Life 2 transcurría en una atmósfera industrial tóxica con niños trabajando en fábricas y criaturas biomecánicas como el Cremator. Valve reescribió gran parte de la historia un año antes del lanzamiento para darle un tono más luminoso y dinámico.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="modal" id="secretModal" aria-hidden="true">
+    <div class="modal__box">
+      <button type="button" class="modal__close" id="modalClose">✕</button>
+      <img src="" alt="" class="modal__image" id="modalImage">
+      <span class="modal__meta" id="modalMeta"></span>
+      <h3 class="modal__title" id="modalTitle"></h3>
+      <p class="modal__text" id="modalText"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <span class="footer__logo">🎮 PixelSecret</span>
+        <p class="footer__text">Archivo digital de misterios y curiosidades gamer.</p>
+      </div>
+      <p class="footer__copy">© 2026 PixelSecret — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

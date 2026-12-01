@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lore Oculto — PixelSecret</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page">
+
+  <div class="topbar">
+    <div class="topbar__dots">
+      <span class="topbar__dot topbar__dot--green"></span>
+      <span class="topbar__dot topbar__dot--red"></span>
+      <span class="topbar__dot topbar__dot--yellow"></span>
+    </div>
+    <span class="topbar__title">PixelSecret — Curiosidades y Secretos</span>
+  </div>
+
+  <header class="header">
+    <div class="header__logo">
+      <span class="header__logo-icon">🎮</span>
+      <span class="header__logo-text">PixelSecret</span>
+    </div>
+
+    <nav class="header__nav">
+      <ul class="header__list">
+        <li class="header__item">
+          <a href="index.html" class="header__link">INICIO</a>
+        </li>
+
+        <li class="header__item header__item--dropdown">
+          <button type="button" class="header__link header__link--active" id="dropdownToggle" aria-expanded="false">
+            CURIOSIDADES <span class="header__arrow">▾</span>
+          </button>
+
+          <ul class="dropdown" id="dropdownMenu">
+            <li class="dropdown__item">
+              <a href="easter-eggs.html" class="dropdown__link">🥚 Easter Eggs</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="bugs-famosos.html" class="dropdown__link">👾 Bugs Famosos</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="contenido-borrado.html" class="dropdown__link">✂️ Contenido Borrado</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="lore-oculto.html" class="dropdown__link">📜 Lore Oculto</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="records-miticos.html" class="dropdown__link">🏆 Récords Míticos</a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page__content">
+
+    <section class="category-hero">
+      <span class="category-hero__breadcrumb">INICIO / CURIOSIDADES / LORE OCULTO</span>
+      <h1 class="category-hero__title">📜 Lore Oculto</h1>
+      <p class="category-hero__description">
+        Historias escondidas en audios invertidos, descripciones de objetos y detalles del escenario.
+      </p>
+    </section>
+
+    <section class="featured">
+      <div class="featured__toolbar">
+        <h2 class="featured__heading">&gt; ARCHIVOS ENCONTRADOS</h2>
+
+        <div class="filters">
+          <button type="button" class="filters__btn filters__btn--active" data-filter="all">TODOS</button>
+          <button type="button" class="filters__btn" data-filter="90s">RETRO 90s</button>
+          <button type="button" class="filters__btn" data-filter="2000s">2000s</button>
+          <button type="button" class="filters__btn" data-filter="moderno">MODERNO</button>
+        </div>
+      </div>
+
+      <div class="featured__grid">
+        <article class="card" data-era="90s">
+          <img src="img/silenthill.jpg" alt="Silent Hill" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">📜 LORE OCULTO • SILENT HILL</span>
+            <h3 class="card__title">Los susurros invertidos en Alchemilla</h3>
+            <p class="card__text">
+              Al reproducir al revés ciertos audios ambientales del hospital, se escuchan voces ocultas que revelan el pasado de Alessa.
+            </p>
+            <button type="button" class="card__btn"
+              data-title="Los susurros invertidos en Alchemilla"
+              data-meta="1999 • PlayStation 1 • RETRO 90s"
+              data-img="img/silenthill.jpg"
+              data-detail="El compositor Akira Yamaoka ocultó pistas narrativas dentro del diseño sonoro del hospital Alchemilla. Al invertir los archivos de audio ambientales se distinguen frases murmuradas sobre el sufrimiento de Alessa Gillespie antes de los eventos del juego.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-era="moderno">
+          <img src="img/fnaf.jpg" alt="Five Nights at Freddys" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">📜 LORE OCULTO • FIVE NIGHTS AT FREDDY'S</span>
+            <h3 class="card__title">Los recortes de periódico en los pasillos</h3>
+            <p class="card__text">
+              De forma totalmente aleatoria, los carteles de las paredes cambian por noticias reales sobre desapariciones en la pizzería.
+            </p>
+            <button type="button" class="card__btn"
+              data-title="Los recortes de periódico en los pasillos"
+              data-meta="2014 • PC • MODERNO"
+              data-img="img/fnaf.jpg"
+              data-detail="En la cámara 4B del primer juego, existe una probabilidad muy baja de que los pósteres infantiles sean reemplazados por recortes de periódico que narran la desaparición de cinco niños y el cierre sanitario del local, revelando toda la trama oculta sin diálogos.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-era="moderno">
+          <img src="img/hollow.jpg" alt="Hollow Knight" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">📜 LORE OCULTO • HOLLOW KNIGHT</span>
+            <h3 class="card__title">El recuerdo sellado en el Abismo</h3>
+            <p class="card__text">
+              Al descender hasta lo más profundo de Hallownest con el Aguijón Onírico, descubres el origen real del protagonista.
+            </p>
+            <button type="button" class="card__btn"
+              data-title="El recuerdo sellado en el Abismo"
+              data-meta="2017 • PC / Consola • MODERNO"
+              data-img="img/hollow.jpg"
+              data-detail="Cuando obtienes el Corazón del Vacío y regresas al fondo del Abismo, una visión oculta muestra cómo el Rey Pálido descartó miles de vasijas imperfectas en la oscuridad, revelando que el protagonista logró escapar desde las profundidades.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="modal" id="secretModal" aria-hidden="true">
+    <div class="modal__box">
+      <button type="button" class="modal__close" id="modalClose">✕</button>
+      <img src="" alt="" class="modal__image" id="modalImage">
+      <span class="modal__meta" id="modalMeta"></span>
+      <h3 class="modal__title" id="modalTitle"></h3>
+      <p class="modal__text" id="modalText"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <span class="footer__logo">🎮 PixelSecret</span>
+        <p class="footer__text">Archivo digital de misterios y curiosidades gamer.</p>
+      </div>
+      <p class="footer__copy">© 2026 PixelSecret — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

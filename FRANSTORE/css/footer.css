@@ -1,0 +1,35 @@
+.footer {
+  width: 100%;
+  background-color: #1c2532;
+  border-top: 1px solid #2d3748;
+  padding: 24px 32px;
+  margin-top: auto;
+}
+
+.footer__container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer__logo {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.footer__text {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.footer__copy {
+  font-size: 12px;
+  color: #cbd5e1;
+}

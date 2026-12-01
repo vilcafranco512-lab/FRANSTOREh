@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easter Eggs — PixelSecret</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page">
+
+  <div class="topbar">
+    <div class="topbar__dots">
+      <span class="topbar__dot topbar__dot--green"></span>
+      <span class="topbar__dot topbar__dot--red"></span>
+      <span class="topbar__dot topbar__dot--yellow"></span>
+    </div>
+    <span class="topbar__title">PixelSecret — Curiosidades y Secretos</span>
+  </div>
+
+  <header class="header">
+    <div class="header__logo">
+      <span class="header__logo-icon">🎮</span>
+      <span class="header__logo-text">PixelSecret</span>
+    </div>
+
+    <nav class="header__nav">
+      <ul class="header__list">
+        <li class="header__item">
+          <a href="index.html" class="header__link">INICIO</a>
+        </li>
+
+        <li class="header__item header__item--dropdown">
+          <button type="button" class="header__link header__link--active" id="dropdownToggle" aria-expanded="false">
+            CURIOSIDADES <span class="header__arrow">▾</span>
+          </button>
+
+          <ul class="dropdown" id="dropdownMenu">
+            <li class="dropdown__item">
+              <a href="easter-eggs.html" class="dropdown__link">🥚 Easter Eggs</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="bugs-famosos.html" class="dropdown__link">👾 Bugs Famosos</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="contenido-borrado.html" class="dropdown__link">✂️ Contenido Borrado</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="lore-oculto.html" class="dropdown__link">📜 Lore Oculto</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="records-miticos.html" class="dropdown__link">🏆 Récords Míticos</a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page__content">
+
+    <section class="category-hero">
+      <span class="category-hero__breadcrumb">INICIO / CURIOSIDADES / EASTER EGGS</span>
+      <h1 class="category-hero__title">🥚 Easter Eggs</h1>
+      <p class="category-hero__description">
+        Mensajes ocultos, habitaciones secretas y bromas escondidas por los desarrolladores.
+      </p>
+    </section>
+
+    <section class="featured">
+      <div class="featured__toolbar">
+        <h2 class="featured__heading">&gt; ARCHIVOS ENCONTRADOS</h2>
+
+        <div class="filters">
+          <button type="button" class="filters__btn filters__btn--active" data-filter="all">TODOS</button>
+          <button type="button" class="filters__btn" data-filter="90s">RETRO 90s</button>
+          <button type="button" class="filters__btn" data-filter="2000s">2000s</button>
+          <button type="button" class="filters__btn" data-filter="moderno">MODERNO</button>
+        </div>
+      </div>
+
+      <div class="featured__grid">
+        <article class="card" data-era="90s">
+          <img src="img/zelda.jpg" alt="Zelda A Link to the Past" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">🥚 EASTER EGG • ZELDA: A LINK TO THE PAST</span>
+            <h3 class="card__title">El cuarto secreto de Chris Houlihan</h3>
+            <p class="card__text">
+              Existe una habitación oculta llena de rupias azules dedicada al ganador de un concurso de la revista Nintendo Power en 1990.
+            </p>
+            <button type="button" class="card__btn"
+              data-title="El cuarto secreto de Chris Houlihan"
+              data-meta="1991 • Super Nintendo (SNES) • RETRO 90s"
+              data-img="img/zelda.jpg"
+              data-detail="Esta habitación se diseñó como un cuarto de emergencia cuando el juego no podía cargar una transición a tiempo, pero los desarrolladores aprovecharon para homenajear a Chris Houlihan. Se puede entrar usando las Botas de Pegaso desde el Santuario hasta el patio del Castillo de Hyrule en menos de 15 segundos.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-era="2000s">
+          <img src="img/gta.jpg" alt="GTA San Andreas" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">🥚 EASTER EGG • GTA: SAN ANDREAS</span>
+            <h3 class="card__title">El cartel secreto del puente Gant</h3>
+            <p class="card__text">
+              Si subes con un jetpack hasta lo más alto del puente rojo de San Fierro, encontrarás un letrero oculto puesto por los desarrolladores que dice: "Aquí no hay Easter Eggs, vete".
+            </p>
+            <button type="button" class="card__btn"
+              data-title="El cartel secreto del puente Gant"
+              data-meta="2004 • PlayStation 2 / PC • 2000s"
+              data-img="img/gta.jpg"
+              data-detail="En lo alto de una de las torres del puente Gant en San Fierro, Rockstar colocó una textura con el mensaje 'There are no Easter Eggs up here. Go away.' como broma directa a los jugadores que usaban el jetpack o helicópteros para buscar secretos en los límites del mapa.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-era="2000s">
+          <img src="img/halo.jpg" alt="Halo Combat Evolved" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">🥚 EASTER EGG • HALO: COMBAT EVOLVED</span>
+            <h3 class="card__title">El Grunt sediento del nivel final</h3>
+            <p class="card__text">
+              Al final de la última misión, si te desvías del camino principal encontrarás un enemigo que no ataca y habla sobre la sed que tiene.
+            </p>
+            <button type="button" class="card__btn"
+              data-title="El Grunt sediento del nivel final"
+              data-meta="2001 • Xbox • 2000s"
+              data-img="img/halo.jpg"
+              data-detail="Durante la carrera final en Warthog del nivel 'Las Fauces', si detienes el vehículo y entras por un pasillo lateral cerca del final del puente, verás a un Grunt solitario que no dispara. Si te acercas, te dirá con voz graciosa que está esperando algo de beber antes de que explote la nave.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="modal" id="secretModal" aria-hidden="true">
+    <div class="modal__box">
+      <button type="button" class="modal__close" id="modalClose">✕</button>
+      <img src="" alt="" class="modal__image" id="modalImage">
+      <span class="modal__meta" id="modalMeta"></span>
+      <h3 class="modal__title" id="modalTitle"></h3>
+      <p class="modal__text" id="modalText"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <span class="footer__logo">🎮 PixelSecret</span>
+        <p class="footer__text">Archivo digital de misterios y curiosidades gamer.</p>
+      </div>
+      <p class="footer__copy">© 2026 PixelSecret — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
