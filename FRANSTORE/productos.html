@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Récords Míticos — FRANSTORE</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page">
+
+  <div class="topbar">
+    <div class="topbar__dots">
+      <span class="topbar__dot topbar__dot--green"></span>
+      <span class="topbar__dot topbar__dot--red"></span>
+      <span class="topbar__dot topbar__dot--yellow"></span>
+    </div>
+    <span class="topbar__title">PixelSecret — Curiosidades y Secretos</span>
+  </div>
+
+  <header class="header">
+    <div class="header__logo">
+      <span class="header__logo-icon">🎮</span>
+      <span class="header__logo-text">PixelSecret</span>
+    </div>
+
+    <nav class="header__nav">
+      <ul class="header__list">
+        <li class="header__item">
+          <a href="index.html" class="header__link">INICIO</a>
+        </li>
+
+        <li class="header__item header__item--dropdown">
+          <button type="button" class="header__link header__link--active" id="dropdownToggle" aria-expanded="false">
+            CURIOSIDADES <span class="header__arrow">▾</span>
+          </button>
+
+          <ul class="dropdown" id="dropdownMenu">
+            <li class="dropdown__item">
+              <a href="teclados.html" class="dropdown__link">🥚 Easter Eggs</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="ratones.html" class="dropdown__link">👾 Bugs Famosos</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="audio.html" class="dropdown__link">✂️ Contenido Borrado</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="accesorios.html" class="dropdown__link">📜 Lore Oculto</a>
+            </li>
+            <li class="dropdown__item">
+              <a href="productos.html" class="dropdown__link">🏆 Récords Míticos</a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page__content">
+
+    <section class="category-hero">
+      <span class="category-hero__breadcrumb">INICIO / CURIOSIDADES / RÉCORDS MÍTICOS</span>
+      <h1 class="category-hero__title">🏆 Récords Míticos</h1>
+      <p class="category-hero__description">
+        Hazañas históricas, puntuaciones perfectas y marcas que parecían imposibles de superar.
+      </p>
+    </section>
+
+    <section class="featured">
+      <div class="featured__toolbar">
+        <h2 class="featured__heading">&gt; ARCHIVOS ENCONTRADOS</h2>
+
+        <div class="filters">
+          <button type="button" class="filters__btn filters__btn--active" data-filter="all">TODOS</button>
+          <button type="button" class="filters__btn" data-filter="90s">RETRO 90s</button>
+          <button type="button" class="filters__btn" data-filter="2000s">2000s</button>
+          <button type="button" class="filters__btn" data-filter="moderno">MODERNO</button>
+        </div>
+      </div>
+
+      <div class="featured__grid">
+        <article class="card" data-era="90s">
+          <img src="img/pacman.jpg" alt="Pac-Man" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">🏆 RÉCORD MÍTICO • PAC-MAN</span>
+            <h3 class="card__title">La partida perfecta de 3,333,360 puntos</h3>
+            <p class="card__text">
+              Superar los 255 niveles sin perder una sola vida hasta llegar a la famosa pantalla partida por desbordamiento de memoria.
+            </p>
+            <button type="button" class="card__btn"
+              data-title="La partida perfecta de 3,333,360 puntos"
+              data-meta="1999 • Arcade • RETRO 90s"
+              data-img="img/pacman.jpg"
+              data-detail="Billy Mitchell logró en 1999 la primera partida perfecta de Pac-Man comiendo cada punto, fruta y fantasma en los 255 niveles jugables hasta alcanzar el nivel 256, donde un error de programación de 8 bits corrompe la mitad derecha de la pantalla.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-era="90s">
+          <img src="img/mariobros.jpg" alt="Super Mario Bros" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">🏆 RÉCORD MÍTICO • SUPER MARIO BROS.</span>
+            <h3 class="card__title">Terminar el juego en menos de 4:55</h3>
+            <p class="card__text">
+              Años de optimización al milímetro usando fallos de colisión y atajos para ahorrar fracciones de segundo.
+            </p>
+            <button type="button" class="card__btn"
+              data-title="Terminar el juego en menos de 4:55"
+              data-meta="1985 • NES • RETRO 90s"
+              data-img="img/mariobros.jpg"
+              data-detail="Debido a la regla de los 'Framerules' de Super Mario Bros. (donde el juego comprueba el final de nivel cada 21 fotogramas), los speedrunners tuvieron que perfeccionar trucos casi imposibles como el 'Flagpole Glitch' para bajar de los 4 minutos y 55 segundos.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-era="moderno">
+          <img src="img/tetris.jpg" alt="Tetris NES" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">🏆 RÉCORD MÍTICO • TETRIS (NES)</span>
+            <h3 class="card__title">El primer humano en vencer a Tetris</h3>
+            <p class="card__text">
+              Durante 34 años se creyó que solo una inteligencia artificial podía llegar hasta el colapso del código del juego.
+            </p>
+            <button type="button" class="card__btn"
+              data-title="El primer humano en vencer a Tetris"
+              data-meta="2023 • NES • MODERNO"
+              data-img="img/tetris.jpg"
+              data-detail="En diciembre de 2023, el joven jugador Willis Gibson ('Blue Scuti') alcanzó el nivel 157 en la versión clásica de NES usando la técnica 'Rolling', provocando la pantalla de congelamiento total del juego (Kill Screen), una hazaña nunca antes lograda por un ser humano.">
+              [ + LEER EXPEDIENTE ]
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="modal" id="secretModal" aria-hidden="true">
+    <div class="modal__box">
+      <button type="button" class="modal__close" id="modalClose">✕</button>
+      <img src="" alt="" class="modal__image" id="modalImage">
+      <span class="modal__meta" id="modalMeta"></span>
+      <h3 class="modal__title" id="modalTitle"></h3>
+      <p class="modal__text" id="modalText"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <span class="footer__logo">🎮 PixelSecret</span>
+        <p class="footer__text">Archivo digital de misterios y curiosidades gamer.</p>
+      </div>
+      <p class="footer__copy">© 2026 PixelSecret — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
